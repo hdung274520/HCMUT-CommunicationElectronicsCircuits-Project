@@ -1,0 +1,12 @@
+History/
+Project Logs for */
+Project Outputs for */
+__preview/
+*.LOG
+*.drc
+.vscode/
+
+# Ignore large archives that exceed GitHub limits
+*.rar
+*.zip
+*.7z
